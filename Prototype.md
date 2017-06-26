@@ -27,8 +27,9 @@
 8.click on the order, you can see the details.   
 
 ### User comment the restaurant
-1) Search boston(or other area) in the search bar（if you want to login, please click the logo to return to the homepage)
-2)Click on Open review and write a review.
+1.Search boston(or other area) in the search bar（if you want to login, please click the logo to return to the homepage)  
+
+2.Click on Open review and write a review.
 
 ### User create/modify a restaurant 
 1.login as (bob)  
@@ -55,8 +56,12 @@
 5.choose a delivery man
 
 ### User change order status
-1.login as charlie
-2.click my deliveries
-3.click on the order
-4.update the order status to ontheway
+1.login as charlie 
+
+2.click my deliveries  
+
+3.click on the order 
+
+4.update the order status to ontheway 
+
 5.update again to completed
