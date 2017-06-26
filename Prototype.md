@@ -10,14 +10,21 @@
 
 ## User to domain object relations:
 ### User create an order
-1.login as alice and click on the logo
-2.Search the restaurant
-3.click on one restaurant name
-4.choose a food from the menu and addtocart
-5.click on the check out in the top right shopping cart
-6.fill in all the information and then check out
-7.click on  my order on the top right, then the created order is there.
-8.click on the order, you can see the details.
+1.login as alice and click on the logo  
+
+2.Search the restaurant   
+
+3.click on one restaurant name   
+
+4.choose a food from the menu and addtocart   
+
+5.click on the check out in the top right shopping cart   
+
+6.fill in all the information and then check out   
+
+7.click on  my order on the top right, then the created order is there.   
+
+8.click on the order, you can see the details.   
 
 User comment the restaurant
 1) Search boston(or other area) in the search bar（if you want to login, please click the logo to return to the homepage)
