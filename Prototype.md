@@ -1,4 +1,6 @@
-## User to user relation：user read other users review.
+## User to user relation
+
+### user read other users review.
 
 1. Search boston(or other area) in the search bar（if you want to login, please click the logo to return to the homepage)
 
