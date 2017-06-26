@@ -66,13 +66,13 @@
 
 5.update again to completed
 
-### Search and view the detail of the research
+## Search and view the detail of the research
 
 1.Search the restaurant at homepage.  
 
 2.click on the restaurant name to view the menu
 
-### Admin manage the users
+## Admin manage the users
 1.login as admin/admin  
 
 1.you can manage or search based on the username
